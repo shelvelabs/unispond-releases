@@ -1,0 +1,19 @@
+{
+  "version": "0.1.2",
+  "notes": "- From this version on, updates arrive inside the app: when a new version is out, an Update button appears at the top of the window\n- A short tour of the app the first time you sign in. Skip it any time, or take it again from the account menu\n- Settings › Account shows your version and can check for updates\n- A cleaner installer window on Mac",
+  "pub_date": "2026-12-16T15:16:48Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.1.2/Unispond-Meet-macOS-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3dtdWxBNkpaMlJBVUlDZXZmcWEzR0MwWmQrNWExNEhDTnFXVHpWdjRVYzNBanVicHZ0WGd5Wnc3K24wUDNTeUhKWmpXZTZBekV4YThXSFFvenV5cGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMwOTYyCWZpbGU6VW5pc3BvbmQgTWVldC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjIKd3J6bjhDaU5hR1FONWN5bDdVdkJJb0o5OWhVVEZXUExjSVBMOTduZFk1amNLS3lYcjRCNGFRbWd2TnA2eTJKYVpvUXFGL2Z4M1JBeG9wZ2JSNXhmQmc9PQo="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.1.2/Unispond-Meet-Windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3ljZzFEZC9ReTBqcHR1WGVwTWVjaDFTdFlzUURCU0o5cVdEVVBqb2c3TkhNTUhaWk5FY2Zsb3Rtck56b3NabFJkWkVsK0c5YlRvVjNGMGsyUWtoSGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyMzg4CWZpbGU6VW5pc3BvbmQgTWVldF8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKTlZlQ21MeHgwdEYwQU9xUmwyY242dFJkNVBmRk15eW40akQ0QUpWbDBUa2QxZDJSd24yNGhoSFo5YmM2NlBvR3R1OWRQdE1QREFBNGxmK3JTL0Q5Qmc9PQo="
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.1.2/Unispond-Meet-Linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMytOT2NYcVhYdS9TUXlNVlJRNy9EYytnOUpVejladEhXNWFqOXl1RDVkcVIvQ0dXWi9DRGdvWHh0NjVJeVZrdkI5aU9UZkd5RXJmbnZzTUlJRCtjRGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyMTEwCWZpbGU6VW5pc3BvbmQgTWVldF8wLjEuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4yCjZ2TTZHZnIrVWJUVjc0SHBQWHlOb3NVUVd6TGhPMi9JbTBmZ0VNK1Nhd3JYbStwNW0vbHlGMm4xSGxURk44a0xWNzF0VGJJSlV6NVRzQzR1SDBBaEJ3PT0K"
+    }
+  }
+}

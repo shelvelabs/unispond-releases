@@ -1,0 +1,19 @@
+{
+  "version": "0.2.3",
+  "notes": "- From this version on, updates arrive inside the app: when a new version is out, an Update button appears at the top of the window\n- A short tour of the app the first time you sign in. Skip it any time, or take it again from the account menu\n- Settings › Account shows your version and can check for updates\n- A cleaner installer window on Mac",
+  "pub_date": "2026-12-16T15:16:51Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.2.3/Unispond-macOS-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzQzYmNlRnM5dm85VzM5QU5qc3VjV2tkZG11eVRIcUxqWnA4b1QrRDBvT2ZncHV2cmd4bzBLZjJlQlBRbWU0MmlXd01uSXNTZUtqa1FZOXJFNEhlbFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMwOTAwCWZpbGU6VW5pc3BvbmQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4zClpTZVRxampzNWJGbUYzY0hsWUVhTlp2Y1FRdWxsbGdiQVl1UitjSTVPQzRUcGNTWnc3SDB2U3Vvc2pQK01hRFRxNGNlWDVHTEZadUw1czdVcXFrUkF3PT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.2.3/Unispond-Windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMy9oVExwTEU5KzhUV2JjZnRwTUhnT2JwVDlnWlplSHFiT1FZZVhUOVF1ejRKRHQ4ZzlXM3VDOWFxVUNRaHR0Ry9YVEJrTkp3UzNkbysxUXZ2ZmZIV2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyMTM3CWZpbGU6VW5pc3BvbmRfMC4yLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4zCmx1anNZSElmQ3lRVENxdkNmUVVpaHBTeFQxeE44RTlvRVViRWxPWHhRWDRtUnRLb3c5cXo5QlA3NmdRTTdobUVmSG5PT1oyRUQ2bk9GTGhabUxteUN3PT0K"
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.2.3/Unispond-Linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzNlQmVwVk5ENWlpRGc1YzI0OVIvcWtEaE1SUzdtVjhXUEx2eHVLdHY4NkFGaERqbHNiTzBNblloSUowV25VbnVaNWtmZnhHTWJQcTRVcnFWUEJVaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMyMDk1CWZpbGU6VW5pc3BvbmRfMC4yLjNfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjIuMwpwVklsQTc1eFN4NkErTWN2Y21ydWpjbVpjdnFKVmV0dTIwb0pjZWZHbFVWTCszVGREMi9LWjVIOS9UT25OSzdqMUNvWVZwOGxhZmQyL2M4RE56Z2pDQT09Cg=="
+    }
+  }
+}
