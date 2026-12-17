@@ -1,6 +1,6 @@
 # Unispond Official Desktop Releases
 
-Public binary distribution repository for **Unispond by ShelveLabs** (`https://unispond.com`).
+Public binary distribution repository for **Unispond by ShelveLabs** ([unispond.com](https://unispond.com)).
 
 Compiled desktop installers are uploaded to GitHub Releases here so **`unispond-web`** and users can download binaries directly without exposing private source repositories (`unispond-windows`, `unispond-mac`, `unispond-linux`).
 
