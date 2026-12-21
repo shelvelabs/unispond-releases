@@ -1,19 +1,19 @@
 {
-  "version": "0.3.0",
-  "notes": "- Shortcuts while a session runs: ⌘⇧H hides or shows Unispond, ⌘⇧L pauses scrolling, ⌘⇧S takes a screenshot and solves it (Ctrl+Shift on Windows and Linux). Change them in Settings › Preferences › Shortcuts\n- Scrolling up in the live window also pauses scrolling. Scroll back to the bottom to resume\n- Choose what screenshots capture: the main display, another display or one window\n- Terms to spell right: add names and tech terms so transcription and answers spell them correctly\n- Hide Unispond from the Dock, taskbar and app switcher during sessions, if you want (Settings › Appearance)\n- Wipe a session's transcript and summaries from your computer and Unispond's servers, or wipe automatically when a session ends\n- Follow-up questions build on your last answer, even after a long conversation",
-  "pub_date": "2026-12-21T09:43:27Z",
+  "version": "0.4.0",
+  "notes": "- Your own OpenAI, Anthropic or Gemini keys are now free to use. Add them in Settings › AI providers\n- New Answer with switch on Home: Unispond minutes or your own keys for each session\n- New accounts get a 10-minute, 10-answer free trial\n- Practice & knowledge and Settings › AI providers are open to everyone",
+  "pub_date": "2026-12-21T15:31:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.3.0/Unispond-macOS-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzdGQWV4TVBoY0FaZE9IVmJ3Zk5JUnEycTJHbW5wU29LSTZjdVk1d0NpMmQzcVhGaVR6RXRCeE5KT1llTjk3WUtUVDRNNzVwQTVXamVsNkppR0xkZFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ0MzYxCWZpbGU6VW5pc3BvbmQuYXBwLnRhci5negl2ZXJzaW9uOjAuMy4wCm8rSWFWSFpGQTY0azgrT1BQNFJWSE1xY1RFUysyWkZDYlZxaVZiUkY2QkdrbTFyc0R3aXU3Z2IwZ2NDQkIyVXo3OGRYeUdodFYrMnM4RjlkOHhMNUNBPT0K"
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.4.0/Unispond-macOS-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzllcTY5VWp5V2lrazJ4Mi9aWStQVnVJaDVaOXdjY0dmdE1VTkoxWDdLbTRwSkZ4NklnK1BtNm1IUnJYOGd3T1hlL2F6SERJTC9WTlRyNU9pbjlHekFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYyNTE1CWZpbGU6VW5pc3BvbmQuYXBwLnRhci5negl2ZXJzaW9uOjAuNC4wCmUvWUFRZHdDT1RmMkhPOENVNzJYeFlmYkM4SnVQS2VHY1FaSVdCZFFWT1gvUzRucGF0bnllNUhiRFV0dlF4UjBqSVhSRk9nejQwZDYxT3R5VHJTZ0J3PT0K"
     },
     "windows-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.3.0/Unispond-Windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3dwdUpybThpN3BLLzIwSkZTVEZRRmRDbFZmNWh1VGZFK3E5dEN6RDhOdHhBOEFXNDZwczl4ZjgxZDllcTNlV1JlbVFYMDM4S3JvVXdoSmZDM1AxZlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ1NTQ0CWZpbGU6VW5pc3BvbmRfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCkh1QTBLdFFLWlhjY3dVbmswOU5xZ3Uzb3E0bFZZUHJWVzhvQllyV1pKdDRjS2RueGl4ak14MU44RkhPNGdKWW93ZUlkMlFFUzlpc0xRYjBYekpoTENnPT0K"
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.4.0/Unispond-Windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzB3aGRZTlFJb0NvTC83UjltTGxOLy80SGxuZWdnZ2NTNkJCREhHaWE1NDNNNnNZWjd2Z3RDOXFYTm5PQkcycFlnbmJlMWUrVHVqY0VGQVlyWWQ4eFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY2ODc0CWZpbGU6VW5pc3BvbmRfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wCkdUd2dlZDlNdzRlQk55TXdyUDVsVnI4eDZtMXIvblVwUkNDMFplSHh5a1VlcG1XdkxtcDZsSUVTSG1ydzBRUUNMUHFWSE9GOXg1aGxBUGwzOHhIekJBPT0K"
     },
     "linux-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.3.0/Unispond-Linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzcxR1gvN1J5NS9ReStPcitOMjNQZHdTTjlkU29XektlRGlYaUJVaDRXY2FESmlvZXdhNkNuS2JxbUJXMzJ2RHoxNmpxSS9BSmJQaWRmNzdJKzQxcXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ1MTgxCWZpbGU6VW5pc3BvbmRfMC4zLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjMuMApNV2lqMHhpeVVURGY4YnoveDF2UFIvKzdMeFUraUJ0d1hZSWJqZnQ3dDUzMG9pV0ZMS2tqRmpkMVRad21mUVVnK3ppRE10RU5LdE5na2hoVkR4UXpEZz09Cg=="
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.4.0/Unispond-Linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3dWUkQzVDVBazhMRGVtenNham9ZaW5SS1QzYU9WeXNBN0NVdVBYTGtNeHhyQUdYNmo2ZStZRXd3Wm1uUmlKZEU5Ryt4SFA1SUcvVmdnZHpGdWhtVUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY2NDQ2CWZpbGU6VW5pc3BvbmRfMC40LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjQuMAp4RWZnV3c2SHF3RTArcU0yeUZVWTZNMUZxMEVVTzhSZytSSUgzcEs1WkVoWG9jQVFCUkVieDM2eVozajQvQXJNQlBGYlZWenJoU09LTlJnd0kwMDZDQT09Cg=="
     }
   }
 }

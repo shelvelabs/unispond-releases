@@ -1,19 +1,19 @@
 {
-  "version": "0.2.0",
-  "notes": "- Shortcuts while a session runs: ⌘⇧H hides or shows Unispond Meet, ⌘⇧L pauses transcript scrolling, ⌘⇧S takes a screenshot (Ctrl+Shift on Windows and Linux). Change them in Settings › Preferences › Shortcuts\n- Scrolling up in the live transcript also pauses scrolling. Scroll back to the bottom to resume\n- Choose what screenshots capture: the main display, another display or one window\n- Terms to spell right: add names and tech terms so transcription and answers spell them correctly\n- Wipe a session's transcript and summaries from your computer and Unispond's servers, or wipe automatically when a session ends. Your briefs are kept",
-  "pub_date": "2026-12-21T09:43:29Z",
+  "version": "0.3.0",
+  "notes": "- Your own OpenAI, Anthropic or Gemini keys are now free to use. Add them in Settings › AI providers\n- New Answer with switch above Start listening: Unispond minutes or your own keys for each session\n- Settings › AI providers is open to everyone",
+  "pub_date": "2026-12-21T15:31:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.2.0/Unispond-Meet-macOS-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzAvWGsvSTFONkRic2FILzl4Q3JFOTUvd0t2MjRWL2NQNEVSWnF4UEpnM2p4SjA5a01kYko2OGdYTStpZXpWeGdoY0Q1NzllTWE3TC94RDE2WGdLb0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ0NDEwCWZpbGU6VW5pc3BvbmQgTWVldC5hcHAudGFyLmd6CXZlcnNpb246MC4yLjAKYWdyWUJLN3o2bUhwYUx3bU1TU24zbUtvVmMvcGs4MU05TTZzTkxPTWNmNUNFdzR2UjBTSG1PdmJIMFBiL21kY0NiaWNlNUtMdGthUWZSKzlvR3lrRFE9PQo="
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.3.0/Unispond-Meet-macOS-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzNsa1ZiSWhYd2p6cU10dEx2dDY5cWhTL0FpM0VNVC80NmV4WTJmNjU3SU9Sd1R3cDdvS3pTcGFKR1laUHdvN1YwcHZhb0xmQmVYdW45a2xOUkZqbkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYyNTU5CWZpbGU6VW5pc3BvbmQgTWVldC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKei83b3k0di8vVThpSGdaTVVaV3N0TVpqUVZBT3JxRCtsMGNqTkVTWmRMZEo1eTdCV3dyNTUrMzVxVFU2VHN5TnVJMTk2T1FmQTlidHp5ZktBSk8zQkE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.2.0/Unispond-Meet-Windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3puTHFCTGo2bHFZVk8vUUhhbjF6RERkNUhXS25BMG5xaU1XcFQ0K3FnQ210MnF0clp4K1crRHQzb3dGOVFUTTJtdEcxMEFScDZiZWswZHZYUVFhdWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ1NjQ0CWZpbGU6VW5pc3BvbmQgTWVldF8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKK1JTQ3NRMWhhRk1qd0VUYUszNzAxZ01UUEtYTnNaVmxYSnBqZnhhNnVjVjRIQlFmTzJWSFpZQlVTNXEyZy9iVU9xQzh6QTJsQlcwcURERkwrRDVXQlE9PQo="
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.3.0/Unispond-Meet-Windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzZIbUw4M1lHa2lQdHpOaWdSUjd0dXNHSHZLZUh6cnlsVmRPYmNqRkJWSVAzbHcrZlE0aFN4eUJ0OVg1cUNHQTNJODJvZXFIMUhkdjBXMVRIRDA0UmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY2ODYyCWZpbGU6VW5pc3BvbmQgTWVldF8wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKdytadlZFRks4ZkRIeE9VTllsM0dITjBwMzhQeHBHczlDMTM1Tld3Z1lYUXE1bzhLaG5QV2RleUNGdHp5b0plancydlFhMmljdUE0aUx5b2sxS1YzQmc9PQo="
     },
     "linux-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.2.0/Unispond-Meet-Linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzhnQjdVYnB0RDBzdWJ4bW44N2xNamhBNmNUWVRnMHNSSGNObHU0UkVFd3Evb1AvNVVSRVRJNml3ODI1dFBvWEVMcUZIK29MQjhVTnIrNzFSK3l2ZndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ1MjA1CWZpbGU6VW5pc3BvbmQgTWVldF8wLjIuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi4wClZoREdPNEtsZDVHbkRyK3YrcFNsZTBsZ3ptNFl3TFltK3NseWRHWjJaSStSS3pPZEgxbkNNaGJtNEYvTEtCVDZSbzB0UlFLVFcvaGRPRmdvNHpwZEF3PT0K"
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.3.0/Unispond-Meet-Linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzVXSDNTU1dXTGlwREk4RmgyYTZBeG16bUMxNDdZWk9HcGkweGU4LzI4bVZjWGV4NlQ5WUNENkJsaGVUZmVKNXNodldJMGpReXJxdWNES0VCMjNNK0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY2NDU2CWZpbGU6VW5pc3BvbmQgTWVldF8wLjMuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4wCldhaUxXWWFzVHl2VUtmQ2g5Nmlaa0FmekRRYVpsOVA1VGtXS0lnTVFvV0FyOHZhRGYrajlLQUpKcHpHM2t1b1pzMWNOVHZIWjJ5cjNjdFYzVzY4K0RnPT0K"
     }
   }
 }
