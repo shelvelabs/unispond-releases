@@ -1,19 +1,19 @@
 {
-  "version": "0.4.0",
-  "notes": "- Your own OpenAI, Anthropic or Gemini keys are now free to use. Add them in Settings › AI providers\n- New Answer with switch on Home: Unispond minutes or your own keys for each session\n- New accounts get a 10-minute, 10-answer free trial\n- Practice & knowledge and Settings › AI providers are open to everyone",
-  "pub_date": "2026-12-21T15:31:43Z",
+  "version": "0.5.0",
+  "notes": "- Answer with a model on your own computer through Ollama\n- Offline transcription for own-keys sessions: download once (190 MB), then speech becomes text on your computer\n- One Use my own keys setting: choose one provider and model in Settings › AI providers\n- Settings shows how to get a free Gemini key\n- Answer with stays on what you choose\n- Unispond minutes pick the AI for you",
+  "pub_date": "2026-12-22T06:16:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.4.0/Unispond-macOS-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzllcTY5VWp5V2lrazJ4Mi9aWStQVnVJaDVaOXdjY0dmdE1VTkoxWDdLbTRwSkZ4NklnK1BtNm1IUnJYOGd3T1hlL2F6SERJTC9WTlRyNU9pbjlHekFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYyNTE1CWZpbGU6VW5pc3BvbmQuYXBwLnRhci5negl2ZXJzaW9uOjAuNC4wCmUvWUFRZHdDT1RmMkhPOENVNzJYeFlmYkM4SnVQS2VHY1FaSVdCZFFWT1gvUzRucGF0bnllNUhiRFV0dlF4UjBqSVhSRk9nejQwZDYxT3R5VHJTZ0J3PT0K"
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.5.0/Unispond-macOS-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3doRy9HZy94aE5vcVRzRjN4RVJTUXF6b2Z6ZG0xQW01VlFlZU1yb1QyL3JYNnllbEx2akZubDZHbk9iNGxrbjhKQjk2ZUtHbW95Y2I3SnBlNmZWdWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE4NjE0CWZpbGU6VW5pc3BvbmQuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4wCjhrZWI4MkZwbW9RUmpURDBESG5WM05iTy9SM3lGZ3BhUG8rRnpsV3R1U0NBWVhhWXVKRUVCVTAxQ0RpRnhZaDJnRWNlbDZ6enNKMm5laU1KeWhHK0JnPT0K"
     },
     "windows-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.4.0/Unispond-Windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzB3aGRZTlFJb0NvTC83UjltTGxOLy80SGxuZWdnZ2NTNkJCREhHaWE1NDNNNnNZWjd2Z3RDOXFYTm5PQkcycFlnbmJlMWUrVHVqY0VGQVlyWWQ4eFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY2ODc0CWZpbGU6VW5pc3BvbmRfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wCkdUd2dlZDlNdzRlQk55TXdyUDVsVnI4eDZtMXIvblVwUkNDMFplSHh5a1VlcG1XdkxtcDZsSUVTSG1ydzBRUUNMUHFWSE9GOXg1aGxBUGwzOHhIekJBPT0K"
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.5.0/Unispond-Windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzZpV3pHSElibjRZK3hUY25rZUVwMkJocVAxZFhLZk9Yc1ZJM3Z5V1NQT0JiQlBRNkxnTjVXakh6YzNjS2RTSGR5YzhGVFpwZGdkNi9xL2NtdDU4a0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE5NzY1CWZpbGU6VW5pc3BvbmRfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wClF3T2RGWGVkd0dPSGJNbWhMRmpBakJUOUM2QTRXS0FYaE1NWmRER0t5dXA1TWErVG8zTkxPSE5ISXE1ZmRIa2xiVDgyNTJyMjVQTndLcFRNWERsVkFnPT0K"
     },
     "linux-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.4.0/Unispond-Linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3dWUkQzVDVBazhMRGVtenNham9ZaW5SS1QzYU9WeXNBN0NVdVBYTGtNeHhyQUdYNmo2ZStZRXd3Wm1uUmlKZEU5Ryt4SFA1SUcvVmdnZHpGdWhtVUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY2NDQ2CWZpbGU6VW5pc3BvbmRfMC40LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjQuMAp4RWZnV3c2SHF3RTArcU0yeUZVWTZNMUZxMEVVTzhSZytSSUgzcEs1WkVoWG9jQVFCUkVieDM2eVozajQvQXJNQlBGYlZWenJoU09LTlJnd0kwMDZDQT09Cg=="
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.5.0/Unispond-Linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3cycytrT2pvbFoxNlVqWWdBSXFWOWo0bnRoTHNqWDFBVWR2ZURiejZYbE1iWlNKMUxvTkFTSVk3VS9zbFd4djlNdEZGN2dZSGhRa3NyWUk4bk8xMXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE5NDEyCWZpbGU6VW5pc3BvbmRfMC41LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjUuMApCb01uNUhNaUh0d0VJeVB0K2xPTUQ1U2RHcXZUbGhwbWpTcll1d1BaOHJMV0gwUkhkTUF0MU9QTXN3bnBheGZmLy9FNVNxRERJYXNrajYvbVJoUklBUT09Cg=="
     }
   }
 }
