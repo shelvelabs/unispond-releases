@@ -20,7 +20,7 @@ A general request ("commit this", "push it", "fix it on main") is not permission
 2. Bring `main` up to date without changing it: `git switch main`, then `git pull --ff-only`. If that can't fast-forward, stop and ask.
 3. Create a new branch from it: `git switch -c <type>/<short-topic>`, where the type is `feat`, `fix`, `chore` or `docs`. Don't use `--track`: the branch must not follow `main`.
 4. Give each new piece of work its own new branch from a fresh `main`. Don't reuse a branch whose PR has been merged. If new work depends on a branch that isn't merged yet, branch from that one and tell the user to merge it first.
-5. Make the change, then check it: build, type-check, and run the tests this repo has. In the web and Tauri apps that is `npm run build` (`tsc -b && vite build`), plus `cargo test --manifest-path src-tauri/Cargo.toml` where `src-tauri/` exists. In unispond-backend it is `npm run build` and `npm test`.
+5. Make the change, then check it: build, type-check, and run the tests this repo has. In unispond-web, unispond-backend, unispond-interview and unispond-meet that is `npm run build` and `npm test`, plus `cargo test --manifest-path src-tauri/Cargo.toml` where `src-tauri/` exists.
 
 ## Committing
 
