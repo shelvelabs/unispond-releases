@@ -1,19 +1,19 @@
 {
-  "version": "0.5.0",
-  "notes": "- Live text while people speak, free and on your own computer, for own-keys sessions\n- A second speech model, Accurate (574 MB), for Hindi and other languages\n- Choose who transcribes in Settings › AI providers, separate from Answers\n- OpenAI's newer speech models, because OpenAI shuts the older ones down in February 2027\n- Briefs stay on your computer, except while the voice agent uses one in a call\n- The voice agent can join a call with your brief\n- Your last words are kept when you press Stop or quit during a meeting\n- Live transcription reconnects after a short network drop",
-  "pub_date": "2026-12-23T05:11:45Z",
+  "version": "0.6.0",
+  "notes": "- Tries again when the first contact with our server fails, and keeps Start available\n- Keeps up to 10 minutes of speech when the network drops and transcribes it once you're back online\n- Up to 6 screenshots in one question: add with Ctrl+Shift+A (⌘⇧A), ask with Ctrl+Shift+S (⌘⇧S)\n- Screenshot and solve now asks the question too\n- History, summaries and minutes cover the whole meeting, not only its newest 150 lines\n- English (India) as a language",
+  "pub_date": "2026-12-23T11:14:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.5.0/Unispond-Meet-macOS-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzVMbDhpc3k4SkdhUHdmeUxXZVJ5SGRtY3NCTEd1WUFPM3Z3K0lYdXZHTkdkcUkvTnk2UENMWVVqa01pSktmSVFHS0VUWUVMc2UralJXUklPc0hIRmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk4OTc4CWZpbGU6VW5pc3BvbmQgTWVldC5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKZXlPbTVzeU4yZDlEc0haeG5oeSsvRGVyZVFKUjhnY3oxdEZadU9MVEs0QW5jRncraXArZmljRFJ1OW01a2RyM3ZaaVk0VW85aWpoSlBjNTFINVVOQUE9PQo="
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.6.0/Unispond-Meet-macOS-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3o4SlF2Q0ttZ01TcUFVMmRNMGxncXgvNm5IYkpjVTBINXlyTDllUXF4VlBsWFVsSTVwRFlnM0JybUZmcHM1N3kzaVZKMW5rdkl6MGxTUDRtYy9JM1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIzMzM5CWZpbGU6VW5pc3BvbmQgTWVldC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAKYTZmb2ZFZG0vOXVvMzVtaFNUNXE2T0JJcHVJaWJqa2FBcVZ4Znk2S0cySlVkVzhqYXc5dE42T1JuQkQxWlNSWUVBTEdKcmg0WWRMYjhPZUNzYzBqQ1E9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.5.0/Unispond-Meet-Windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzRTelZqRm50R1Z0b3pVTHJBSjhEOHViMzluN3lIeWtYT0VaNlNUYkgrY1piT0pJdmxQanlHWHdKVC9XKzVnZ3pHODFscnFMbDhCWU03RHY2ckJSemdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk5OTAyCWZpbGU6VW5pc3BvbmQgTWVldF8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKUzhFRlNSaHZnZ0dlL3M5NndyUlR4ekxhSVYvbVVLa0l6b0t2aDBScVkwM0xyQVBJM0Npb1RPbmtCMmNhZWVYMEk2dVM1NVFOSEhvYW9FaUJTT1NoQVE9PQo="
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.6.0/Unispond-Meet-Windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzRsa04yRFN5UmZZREkrV2JIbW5RLytEN01ybXp3ZTRiRW9hazZyNnFTUjlFRktTSXlpMk1nWENRNUtuLzArVVlYaGdFWCtWVkNISUtrTHRUQ2RzaHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0MjUyCWZpbGU6VW5pc3BvbmQgTWVldF8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKTlAybWlJcXRTOWpqNEY4RlhOOWpnVGhoV3ZZakIrazVycm9aQ2NTVC9yZmlaRmNFaDBjNWVndExnL0RSNWxVMy9wUXBac1YyUC9NcFNYNndiQVErQWc9PQo="
     },
     "linux-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.5.0/Unispond-Meet-Linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMy9nQUV0c015NmF2TlRzMXRhQmJMZVdrcjk1Z0p4UUpJSjFob0hBVGNmcWJwZ1lHbThzaXFCTTgvQWtyV1NGbUYzVXpJaWRMVHVhdUgrS0dPMHlVTEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk5NDc1CWZpbGU6VW5pc3BvbmQgTWVldF8wLjUuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuNS4wCjJWVTJmY1VQdlhuU1FkcThuY2ZzdFU3Q1B4ZXVLQVpJZEJpZHZ2QTFMNmdYTVdNYnJvK3ZEMXVJaTA3M2hpK29WUFdaL2ZCenZxeTJVc05jVWJLbUJRPT0K"
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.6.0/Unispond-Meet-Linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzdFWlpuUVk1UTZaQ0RGWC9UY25ONUUzODl1NVVISW5wbTZvakhkQUZHQlYva1ZaaXBJRkt3UkQxYmRHOTVpQTZaQnp2dEVtR1NnMSt0cjFpOU9UelFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIzODIzCWZpbGU6VW5pc3BvbmQgTWVldF8wLjYuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuNi4wCjhKT3lDY3o3U1piY2F3U0x6bnFtSkd3U1haZ3cvVXFGc25sVVRkU3BRYzF4U2Zma2RnaXNzZGlIcXBlUTNxK0VzMkc1elBGejEzMVhabDZZc3NaWUNRPT0K"
     }
   }
 }
