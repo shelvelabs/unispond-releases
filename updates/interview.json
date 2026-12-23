@@ -1,19 +1,19 @@
 {
-  "version": "0.5.0",
-  "notes": "- Answer with a model on your own computer through Ollama\n- Offline transcription for own-keys sessions: download once (190 MB), then speech becomes text on your computer\n- One Use my own keys setting: choose one provider and model in Settings › AI providers\n- Settings shows how to get a free Gemini key\n- Answer with stays on what you choose\n- Unispond minutes pick the AI for you",
-  "pub_date": "2026-12-22T06:16:28Z",
+  "version": "0.6.0",
+  "notes": "- Live text while people speak, free and on your own computer, for own-keys sessions\n- A second speech model, Accurate (574 MB), for Hindi and other languages\n- Choose who transcribes in Settings › AI providers, separate from Answers\n- OpenAI's newer speech models, because OpenAI shuts the older ones down in February 2027\n- Your last words are kept when you press Stop or quit during a session\n- Live transcription reconnects after a short network drop",
+  "pub_date": "2026-12-23T05:11:48Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.5.0/Unispond-macOS-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3doRy9HZy94aE5vcVRzRjN4RVJTUXF6b2Z6ZG0xQW01VlFlZU1yb1QyL3JYNnllbEx2akZubDZHbk9iNGxrbjhKQjk2ZUtHbW95Y2I3SnBlNmZWdWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE4NjE0CWZpbGU6VW5pc3BvbmQuYXBwLnRhci5negl2ZXJzaW9uOjAuNS4wCjhrZWI4MkZwbW9RUmpURDBESG5WM05iTy9SM3lGZ3BhUG8rRnpsV3R1U0NBWVhhWXVKRUVCVTAxQ0RpRnhZaDJnRWNlbDZ6enNKMm5laU1KeWhHK0JnPT0K"
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.6.0/Unispond-macOS-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzg4bDN2R2wraW92dWpwb0N1WU5jbE9EWmJPc0g1dGR3L2NtTGltZlVyVUEvUE5uQkMzRU1pU015bllnS2lRUWx1eEJUMFdWWUFVekF1UlpvdnU4bFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk4OTA5CWZpbGU6VW5pc3BvbmQuYXBwLnRhci5negl2ZXJzaW9uOjAuNi4wClJPVlUxWHVLY09lN05kcE9IQmtGWTRNdEk5L2ZNbERDS0lWTE85RElES3lscENmRENxUlBUQ0luQW5KdDRMRkwvT2l3ZUlLUitYc1FhU2U0RHBDNENBPT0K"
     },
     "windows-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.5.0/Unispond-Windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzZpV3pHSElibjRZK3hUY25rZUVwMkJocVAxZFhLZk9Yc1ZJM3Z5V1NQT0JiQlBRNkxnTjVXakh6YzNjS2RTSGR5YzhGVFpwZGdkNi9xL2NtdDU4a0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE5NzY1CWZpbGU6VW5pc3BvbmRfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wClF3T2RGWGVkd0dPSGJNbWhMRmpBakJUOUM2QTRXS0FYaE1NWmRER0t5dXA1TWErVG8zTkxPSE5ISXE1ZmRIa2xiVDgyNTJyMjVQTndLcFRNWERsVkFnPT0K"
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.6.0/Unispond-Windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMythNm1EdVBLVENWR2R0cTV2NkgzVGZBbFF5WTB3QnFGM2RnWVV6UHUvVlhoc0RIMTBySTJVLzFNRTZGZFRxUG5SZTZycGxBcVdRT2gzTzM1cko3bHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk5NzU4CWZpbGU6VW5pc3BvbmRfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCjloYnZzVFV6bVhKMEc0NXN6UmpUQm1WZzZ0RWg5TFpXMTdSVWl4cC9PRUxnMEhmNmMzMmk1dnU1ODJuMGNSVGxwOGJ6aE5zQ29wb3pXTERWNGpKaER3PT0K"
     },
     "linux-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.5.0/Unispond-Linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3cycytrT2pvbFoxNlVqWWdBSXFWOWo0bnRoTHNqWDFBVWR2ZURiejZYbE1iWlNKMUxvTkFTSVk3VS9zbFd4djlNdEZGN2dZSGhRa3NyWUk4bk8xMXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE5NDEyCWZpbGU6VW5pc3BvbmRfMC41LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjUuMApCb01uNUhNaUh0d0VJeVB0K2xPTUQ1U2RHcXZUbGhwbWpTcll1d1BaOHJMV0gwUkhkTUF0MU9QTXN3bnBheGZmLy9FNVNxRERJYXNrajYvbVJoUklBUT09Cg=="
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/v0.6.0/Unispond-Linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzVUeUlTN0IrTk5sNlhmN0dTTFA0UEYxclo1S0Zrcmx6M28zdFFYWDJZQ0Vxald4V1laTHZZTGlkY01oR0JKVUx2Skk1RXFHOFRybVBkZGMxdDM5ZmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk5NDUxCWZpbGU6VW5pc3BvbmRfMC42LjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjYuMAo1TmQzc3dXaWh3NWdweVVlN3liTXBXWE9EejZYOUdIVTZRb25mOEtWNUVvVEEwY0hpbk1VTjJHUHNNNjdOd3REZXZPWE9US0lOVTN3Nnp5c05yOUpBUT09Cg=="
     }
   }
 }
