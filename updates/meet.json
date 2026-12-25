@@ -1,19 +1,19 @@
 {
-  "version": "0.6.0",
-  "notes": "- Tries again when the first contact with our server fails, and keeps Start available\n- Keeps up to 10 minutes of speech when the network drops and transcribes it once you're back online\n- Up to 6 screenshots in one question: add with Ctrl+Shift+A (⌘⇧A), ask with Ctrl+Shift+S (⌘⇧S)\n- Screenshot and solve now asks the question too\n- History, summaries and minutes cover the whole meeting, not only its newest 150 lines\n- English (India) as a language",
-  "pub_date": "2026-12-23T11:14:40Z",
+  "version": "0.7.0",
+  "notes": "- Ask your past meetings: type a question above your history and get an answer with links to the meetings it came from\n- Every meeting stays on your computer until you delete it, not only the last 5\n- Clearer messages when your AI provider refuses a request, also when a summary fails",
+  "pub_date": "2026-12-25T03:41:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.6.0/Unispond-Meet-macOS-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3o4SlF2Q0ttZ01TcUFVMmRNMGxncXgvNm5IYkpjVTBINXlyTDllUXF4VlBsWFVsSTVwRFlnM0JybUZmcHM1N3kzaVZKMW5rdkl6MGxTUDRtYy9JM1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIzMzM5CWZpbGU6VW5pc3BvbmQgTWVldC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAKYTZmb2ZFZG0vOXVvMzVtaFNUNXE2T0JJcHVJaWJqa2FBcVZ4Znk2S0cySlVkVzhqYXc5dE42T1JuQkQxWlNSWUVBTEdKcmg0WWRMYjhPZUNzYzBqQ1E9PQo="
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.7.0/Unispond-Meet-macOS-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzY2N0drZVR4WjUrSEpCTHdyZWg3eGNCTUVQakZ3OEtWZjYzN1lZdmRid2pYT2FDWUFpQmNyVnFEWEJJZUtVTlVKbmF3c1puNTFCSkp6Q3BOTUpBandzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ3MjU0CWZpbGU6VW5pc3BvbmQgTWVldC5hcHAudGFyLmd6CXZlcnNpb246MC43LjAKdGlYRVFQZFVyRDY0elJIZW5iK0Q3Y29FMU5jbVlzYUR3cGtzUXRHR3BwNjFXK0NRR2NoU2ZwQXJuMUczTFdHQlNTZmxYWXVNc1phNjJVenZmdHJjQ3c9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.6.0/Unispond-Meet-Windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzRsa04yRFN5UmZZREkrV2JIbW5RLytEN01ybXp3ZTRiRW9hazZyNnFTUjlFRktTSXlpMk1nWENRNUtuLzArVVlYaGdFWCtWVkNISUtrTHRUQ2RzaHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0MjUyCWZpbGU6VW5pc3BvbmQgTWVldF8wLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC42LjAKTlAybWlJcXRTOWpqNEY4RlhOOWpnVGhoV3ZZakIrazVycm9aQ2NTVC9yZmlaRmNFaDBjNWVndExnL0RSNWxVMy9wUXBac1YyUC9NcFNYNndiQVErQWc9PQo="
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.7.0/Unispond-Meet-Windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzQ2N1E4b1BvN1J1VTROZmN4R0NxMXF6UFlaNUg1NndJZFFJSFEybnkrWHJ5T1FZanh0MytHa0hWVGViUndYRVIyNUxYbEk1Q2diZVhUeTViSDl5RlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ4Mjc0CWZpbGU6VW5pc3BvbmQgTWVldF8wLjcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC43LjAKU0NoMXFaY2Z6Y29TcHo0R0NiQzRTd3RET0NsVFdqdUQ4azhyWU5Qak9KMGY2QkFxSTdsa01QUWx0TWlnVk8rN2VFeWlvU3hheGV2d2pYa2NTa0V0QWc9PQo="
     },
     "linux-x86_64": {
-      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.6.0/Unispond-Meet-Linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTMzdFWlpuUVk1UTZaQ0RGWC9UY25ONUUzODl1NVVISW5wbTZvakhkQUZHQlYva1ZaaXBJRkt3UkQxYmRHOTVpQTZaQnp2dEVtR1NnMSt0cjFpOU9UelFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIzODIzCWZpbGU6VW5pc3BvbmQgTWVldF8wLjYuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuNi4wCjhKT3lDY3o3U1piY2F3U0x6bnFtSkd3U1haZ3cvVXFGc25sVVRkU3BRYzF4U2Zma2RnaXNzZGlIcXBlUTNxK0VzMkc1elBGejEzMVhabDZZc3NaWUNRPT0K"
+      "url": "https://github.com/shelvelabs/unispond-releases/releases/download/meet-v0.7.0/Unispond-Meet-Linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM2NrNWI5UytTM3pPaDVwaTRQTkxCeHZoTyttRXJRdFlwemdXbkEremxtTVNBNC9OQVc5UCs2cXA5MUxDcFBNWTdDcmdRU2Nvekh1bFY4c3VVWmxtdHJkSHFQdU9NWEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ3NzM5CWZpbGU6VW5pc3BvbmQgTWVldF8wLjcuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuNy4wCklQZmRaazBURElwWUI3aHhjZldJS3YxcVRNVG5JcTN2QTRheWRYTTJ2cXJ5eWtIQXI2eWt1LzZyOFQ3VFpaWVFZNlZTWVlJd3pPOC9CVjlpVjdTZkFnPT0K"
     }
   }
 }
